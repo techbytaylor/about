@@ -2,7 +2,7 @@
 
 **Infrastructure, Automation & Hands-on IT Leadership**
 
-Charlotte, NC metro · matt@matt-taylor.tech · [matt-taylor.tech](https://matt-taylor.tech) · [LinkedIn](https://www.linkedin.com/in/matt-taylor-tech) · [GitHub](https://github.com/matt-taylor-tech)
+Charlotte, NC metro · matt@techbytaylor.com · [techbytaylor.com](https://techbytaylor.com) · [LinkedIn](https://www.linkedin.com/in/matt-taylor-tech) · [GitHub](https://github.com/techbytaylor)
 
 I built the IT foundation for a regional HVAC business and later ran shared platforms for a national organization. As IT Director, I managed budgets and vendors while continuing to build infrastructure, write automation, and run migrations.
 
@@ -10,16 +10,16 @@ Automation and integration are central to that work. I connect business applicat
 
 I’m always reading, following questions that interest me, and teaching myself new skills. I put those ideas to work in a home lab, a workshop, and the independent products on my portfolio.
 
-Architecture write-ups and more of my work are at **[matt-taylor.tech](https://matt-taylor.tech)**.
+Architecture write-ups and more of my work are at **[techbytaylor.com](https://techbytaylor.com)**.
 
 ## Public Code Examples
 
 These smaller tools provide inspectable examples of my engineering work:
 
-- **[Entra stale-guest lifecycle automation](https://github.com/matt-taylor-tech/Entra-StaleGuestsCleanup)**: PowerShell automation with managed identity, report-only defaults, staged enforcement, safety limits, failure alerting, and Pester tests.
-- **[Dell warranty to Freshservice sync](https://github.com/matt-taylor-tech/DellWarrantytoFreshserviceAssets)**: Python integration with dry-run support, defensive data handling, and tests.
-- **[ScreenConnect endpoint operations toolkit](https://github.com/matt-taylor-tech/sc-remote-endpoint-ops-toolkit)**: Session lookup, diagnostics, command execution, and transcript retrieval for AI coding agents, with operating safeguards.
-- **[Subreddit Sounds](https://github.com/matt-taylor-tech/subreddit-sounds)**: Self-hosted Python application with automated checks, container publishing, health checks, and a repeatable delivery workflow.
+- **[Entra stale-guest lifecycle automation](https://github.com/techbytaylor/Entra-StaleGuestsCleanup)**: PowerShell automation with managed identity, report-only defaults, staged enforcement, safety limits, failure alerting, and Pester tests.
+- **[Dell warranty to Freshservice sync](https://github.com/techbytaylor/DellWarrantytoFreshserviceAssets)**: Python integration with dry-run support, defensive data handling, and tests.
+- **[ScreenConnect endpoint operations toolkit](https://github.com/techbytaylor/sc-remote-endpoint-ops-toolkit)**: Session lookup, diagnostics, command execution, and transcript retrieval for AI coding agents, with operating safeguards.
+- **[Subreddit Sounds](https://github.com/techbytaylor/subreddit-sounds)**: Self-hosted Python application with automated checks, container publishing, health checks, and a repeatable delivery workflow.
 
 ## Infrastructure insight and operations tooling
 
@@ -27,7 +27,7 @@ Built workspaces that bring monitoring, remote diagnostics, identity, patching, 
 
 The implementations include AI-assisted investigation, live API connectors, operational data stores, and reusable diagnostic tools. Access controls and safeguards around changes are designed for each environment. This approach works across professional and independently operated environments.
 
-I keep the independent [product case studies](https://matt-taylor.tech/projects/) on my portfolio.
+I keep the independent [product case studies](https://techbytaylor.com/projects/) on my portfolio.
 
 ## Experience
 
@@ -62,7 +62,7 @@ Designed, installed, repaired, and serviced residential and commercial HVAC syst
 
 ## Home Lab and Maker Projects
 
-Run two Hyper-V hosts with Hyper-V Replica, a dedicated iSCSI storage network, redundant Active Directory, Remote Desktop Services, Veeam offsite backup, segmented networking, containers, and a separate Microsoft 365 test tenant. I run it as production, with a Wazuh SIEM, alerting and dashboards built as code, and CI on every change, and it's where I prove out infrastructure and automation before I use them at work. Outside IT, I work on home automation, woodworking, and digital fabrication. [Explore the maker projects](https://matt-taylor.tech/maker).
+Run two Hyper-V hosts with Hyper-V Replica, a dedicated iSCSI storage network, redundant Active Directory, Remote Desktop Services, Veeam offsite backup, segmented networking, containers, and a separate Microsoft 365 test tenant. I run it as production, with a Wazuh SIEM, alerting and dashboards built as code, and CI on every change, and it's where I prove out infrastructure and automation before I use them at work. Outside IT, I work on home automation, woodworking, and digital fabrication. [Explore the maker projects](https://techbytaylor.com/maker).
 
 ## Tools and Platforms
 
